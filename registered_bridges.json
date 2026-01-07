@@ -1,0 +1,82 @@
+[
+    {
+        "bridge_id": "B001",
+        "name": "Forth Bridge",
+        "location": "Queensferry",
+        "bridge_type": "Cantilever",
+        "year_built": 1890,
+        "inspections": [
+            {
+                "date": "2024-03-15",
+                "inspector_name": "John Smith",
+                "condition_score": 72,
+                "defects_found": "Minor Paint Issues on South Tower",
+                "recommendations": "Schdule repainting in the next 2 years"
+            }
+        ]
+    },
+    {
+        "bridge_id": "B002",
+        "name": "Forth Road Bridge",
+        "location": "Queensferry",
+        "bridge_type": "Suspension",
+        "year_built": 1964,
+        "inspections": []
+    },
+    {
+        "bridge_id": "B003",
+        "name": "Queensferry Crossing",
+        "location": "Queensferry",
+        "bridge_type": "Cable-stayed",
+        "year_built": 2017,
+        "inspections": [
+            {
+                "date": "2024-09-20",
+                "inspector_name": "Sarah Jones",
+                "condition_score": 95,
+                "defects_found": "None Observed",
+                "recommendations": "Continue routine Maintenance"
+            }
+        ]
+    },
+    {
+        "bridge_id": "B004",
+        "name": "Erskine Bridge",
+        "location": "Erskine",
+        "bridge_type": "Cable-stayed",
+        "year_built": 1971,
+        "inspections": [
+            {
+                "date": "2025-06-21",
+                "inspector_name": "Victory Ikechi Okwe",
+                "condition_score": 50,
+                "defects_found": "Broken Edges",
+                "recommendations": "Renovate bridge"
+            }
+        ]
+    },
+    {
+        "bridge_id": "B005",
+        "name": "Kingston Bridge",
+        "location": "Glasgow",
+        "bridge_type": "Arch",
+        "year_built": 1970,
+        "inspections": []
+    },
+    {
+        "bridge_id": "B006",
+        "name": "Glasgow Bridge",
+        "location": "Paisley",
+        "bridge_type": "Cantilever",
+        "year_built": 1900,
+        "inspections": [
+            {
+                "date": "2023-04-27",
+                "inspector_name": "James Warwick",
+                "condition_score": 20,
+                "defects_found": "About to Collapse",
+                "recommendations": "Full Rehabilitation"
+            }
+        ]
+    }
+]
